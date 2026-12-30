@@ -1,3 +1,5 @@
+"""Write the bus's one-sentence excuse to /output/entry.txt."""
+
 from pathlib import Path
 
 SENTENCE = (
